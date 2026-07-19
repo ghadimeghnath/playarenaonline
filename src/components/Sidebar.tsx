@@ -41,7 +41,6 @@ export default function Sidebar() {
       <button className="bg-[#FFCC00] text-[#090040] font-bold w-full py-3 rounded-xl flex items-center justify-center gap-2 shadow-[0_4px_15px_rgba(255,204,0,0.3)] hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(255,204,0,0.5)] transition-all cursor-pointer text-sm">
         <Heart className="w-4 h-4 fill-current" /> Support This Platform
       </button>
-      <LatestNews />
 
       <div className="bg-[#471396]/15 border border-[#B13BFF]/15 rounded-xl p-5">
         <h3 className="text-sm font-semibold mb-4 flex items-center gap-2 text-white">
@@ -68,6 +67,7 @@ export default function Sidebar() {
           </a>
         </div>
       </div>
+      <LatestNews />
     </aside>
   );
 }

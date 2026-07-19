@@ -2,7 +2,7 @@
 
 @layer base {
   :root {
-    --bg-deep: #090040;
+    --bg-primary: #090040;
     --bg-purple: #471396;
     --accent-neon: #B13BFF;
     --accent-yellow: #FFCC00;
@@ -12,7 +12,7 @@
   }
 
   body {
-    background-color: var(--bg-deep);
+    background-color: var(--bg-primary);
     color: var(--text-light);
     overflow-x: hidden;
   }
@@ -22,13 +22,16 @@
     width: 8px;
     height: 6px;
   }
+
   ::-webkit-scrollbar-track {
-    background: var(--bg-deep);
+    background: var(--bg-primary);
   }
+
   ::-webkit-scrollbar-thumb {
     background: var(--bg-purple);
     border-radius: 4px;
   }
+
   ::-webkit-scrollbar-thumb:hover {
     background: var(--accent-neon);
   }
@@ -39,6 +42,7 @@
       opacity: 0;
       transform: translateY(-4px);
     }
+
     to {
       opacity: 1;
       transform: translateY(0);
